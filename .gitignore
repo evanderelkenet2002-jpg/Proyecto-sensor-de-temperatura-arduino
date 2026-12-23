@@ -1,0 +1,17 @@
+# Java y Maven
+**/target/
+*.class
+
+# Node.js y Expo
+**/node_modules/
+**/.expo/
+**/dist/
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Configuraciones locales
+.env
+.env.local
